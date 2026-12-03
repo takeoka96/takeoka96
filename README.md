@@ -1,6 +1,6 @@
 ## Hi, I'm takeshi, a Kaggler 👋
 Bridging the front lines and data.  
-To that end, I'm learning data science to tackle social and business issues.
+To that end, I'm learning data science to tackle social and business issues.<br>
 Now focusing on data engineering: building pipelines that turn raw data into reliable insights.
 
 ### Open Badges
