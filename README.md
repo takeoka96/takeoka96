@@ -1,6 +1,7 @@
-## Hi, I'm takeshi 👋 Realizing neurodiversity.  
+## Hi, I'm takeshi, a Kaggler 👋
 Bridging the front lines and data.  
 To that end, I'm learning data science to tackle social and business issues.
+Now focusing on data engineering: building pipelines that turn raw data into reliable insights.
 
 ### Open Badges
 <table>
